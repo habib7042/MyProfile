@@ -3,13 +3,42 @@ import Logo from "../../assets/logo.png"
 //Component
 import Navbar from 'react-bootstrap/Navbar';
 import Nav from 'react-bootstrap/Nav';
-//Style File
-import './navbar.style.css'
+import styled from "styled-components";
 
-const MyNavbar = () => {
+export const MyNavbar = styled(Navbar)`
+    .logo {
+        height: 80;
+        width: 150px;
+    }
+    .nav-theme {
+        background: #05396B;
+        color: white;
+        font-size: 20px;
+    }
+
+    .mr-auto{
+        color:white;
+        text-transform: uppercase;
+    }
+    .animate-navbar {
+        box-shadow: 1px 1px 1px #222;
+        animation: moveDown 0.5s ease-in-out;
+    }
+    @keyframes moveDown {
+        from {
+            transform: translateY(-5rem);
+        }
+        to {
+            transform: translateY(0rem);
+        }
+    }
+`;
+
+
+const NavbarComponent = () => {
     return (
         <div>
-            <Navbar
+            <MyNavbar
             fixed ="top"
             variant ="dark"
             expand ="md"
@@ -33,9 +62,9 @@ const MyNavbar = () => {
                     </Navbar.Collapse>
                 </div>
 
-            </Navbar>
+            </MyNavbar>
         </div>
     )
 }
 
-export default MyNavbar;
+export default NavbarComponent;
