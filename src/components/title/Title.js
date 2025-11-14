@@ -1,7 +1,6 @@
 import React from 'react';
 import Typewriter from 'typewriter-effect';
 import styled from "styled-components";
-import './title.css';
 
 const MyTitle = styled.h1`
   position: absolute;
@@ -13,6 +12,10 @@ const MyTitle = styled.h1`
 
   strong {
     font-size: 1.25em;
+  }
+  .name{
+    text-shadow: 3px 3px 8px white;
+	color: #C3083F;
   }
   div {
     color: ${props => props.theme.textColor};

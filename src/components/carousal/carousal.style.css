@@ -1,4 +1,11 @@
 .custom-img {
     height: 100vh;
     object-fit: cover;
+    filter: brightness(0.7);
+}
+
+@media (max-width: 768px) {
+    .custom-img {
+        height: 50vh;
+    }
 }

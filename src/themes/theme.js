@@ -1,4 +1,4 @@
 export const theme = {
-    primary : '#0b0c10',
-    textColor : '#EFD8D0'
+    primary: "#0b0c10",
+    textColor: "#66fcf1"
 };
